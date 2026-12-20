@@ -8,6 +8,8 @@ This repository currently contains the guide and marketing materials, not the ru
 
 ## Licensing and self-hosting
 
+See the [licensing policy and examples](LICENSING.md), including paid tournaments and commercial integrations.
+
 - **Hosted Hypha:** Free to use, including for paid tournaments and club activities.
 - **Personal and noncommercial self-hosting:** The planned source release will allow this at no charge under the terms included with the release.
 - **Commercial self-hosting:** [Request written permission](https://hypha.lol/feedback/?topic=licensing) before running your own copy for paid events, paying members, or a commercial integration. An inquiry does not grant permission or commit you to a purchase.
