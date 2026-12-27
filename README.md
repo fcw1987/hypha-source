@@ -1,17 +1,21 @@
 # Hypha
 
-Free tools for organizing pickleball. Set up courts and matchups, keep score, or run a league or tournament. No account is needed for players.
+Pickleball on your terms. Set the matchups for a Session, run a League or take a tournament from pool play to the final. Send players a link so they can join without creating an account.
 
-**[Use Hypha](https://hypha.lol/)** · [Player guide](https://hypha.lol/guide/) · [Leagues](https://hypha.lol/league) · [Tournaments](https://hypha.lol/tournaments)
+**[Open Hypha](https://app.hypha.lol/)** · [Player guide](https://hypha.lol/guide/) · [Leagues](https://hypha.lol/league) · [Tournaments](https://hypha.lol/tournaments)
 
-This repository currently contains the guide and marketing materials, not the runnable application. The independent self-hosting release and tested setup instructions are being prepared. Cloning this repository today will not start an independent Hypha server.
+## What’s free?
 
-## Licensing and self-hosting
+Personal, recreational and noncommercial use is completely free. Friends can share actual expenses, such as court rental, without making a profit. Court fees, staff, dues and sanctioning requirements may still apply.
 
-See the [licensing policy and examples](LICENSING.md), including paid tournaments and commercial integrations.
+For a business, a membership program or any intended profit, even $1, please [request a commercial agreement](https://hypha.lol/feedback/?topic=licensing). An agreement may be free or paid, depending on the use. The organizer makes the request. Players don’t need to ask just to join.
 
-- **Hosted Hypha:** Free to use, including for paid tournaments and club activities.
-- **Personal and noncommercial self-hosting:** The planned source release will allow this at no charge under the terms included with the release.
-- **Commercial self-hosting:** [Request written permission](https://hypha.lol/feedback/?topic=licensing) before running your own copy for paid events, paying members, or a commercial integration. An inquiry does not grant permission or commit you to a purchase.
+[Read the policy and examples](LICENSING.md)
 
-An independently hosted copy will use its own data store. Existing sessions, scores, and invitation links do not automatically move to a new server.
+## Self-hosting is in development
+
+This repository contains the public documentation and tour. There’s no runnable application or self-host download here yet.
+
+We’re preparing a source-available edition so groups can run Hypha independently and look after their own data. Personal and noncommercial self-hosting is planned to be completely free. Commercial use will require a separate agreement. We’ll publish tested setup instructions, terms and third-party notices with the release.
+
+An independent server will have its own data store. Existing Sessions, scores and invitation links won’t move automatically.

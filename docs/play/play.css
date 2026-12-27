@@ -214,3 +214,8 @@ footer { padding: 1rem var(--edge) 1.45rem; border-top: 1px solid #383934; } foo
   .mixer .formats { grid-area: 3 / 1; }
 }
 
+/* Keep the tour navigation useful at phone and tablet widths. */
+.brand { min-height: 44px; padding-block: .2em; }
+.resources { flex-wrap: wrap; gap: .2rem 1.6rem; padding: .75rem var(--edge) 1rem; }
+.resources a { display: inline-flex; align-items: center; min-height: 44px; font-size: .95rem; }
+.resources a:hover { text-decoration: underline; text-underline-offset: .25em; }

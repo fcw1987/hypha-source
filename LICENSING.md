@@ -1,20 +1,36 @@
-# Hypha licensing and self-hosting
+# Hypha use and planned self-hosting
 
-This page describes the planned policy. It does not grant rights to application code that has not been released, and a licensing inquiry is not permission. The actual terms and third-party notices will ship with the self-host release.
+This summary explains when to contact Hypha. It does not grant a license, change an existing agreement or create a charge. The self-host edition is in development. Its final terms and third-party notices will accompany the release.
 
-| Scenario | Planned treatment |
+## Using Hypha today
+
+[Open the hosted app](https://app.hypha.lol/). Personal, recreational and noncommercial use is completely free.
+
+| Example | What to do |
 | --- | --- |
-| Open [hypha.lol](https://hypha.lol/) to schedule or score a game, league, or a paid tournament | Free. The organizer can charge for play; Hypha does not take a cut. |
-| Send players a normal link to a game or the website | Free. |
-| Run your own copy for learning, pickup, or a noncommercial group | Free under the terms included with the future release. Splitting actual court costs among friends without a profit is intended to fit here. |
-| A business runs its own copy for paid tournaments, paid members, or to operate its facility | Ask for written permission, even if Hypha is not integrated with another app. |
-| Build Hypha source into a business platform, offer a managed copy to customers, or white-label it | Ask for written permission describing that integration or resale. |
-| Nonprofit fundraising event or membership-based club planning to self-host | The hosted app is free. For self-hosting, ask if the event falls outside the final license’s stated nonprofit or noncommercial permissions. |
+| You join a game, send friends a link or keep score for your group. | Play for free. Individual players don’t need to request permission to join. |
+| Four friends split a $24 court rental at $6 each. | Play for free. Sharing an actual cost without a margin is different from earning a profit. |
+| You organize for a business or a membership program, or you intend to make a profit, even $1. | Please request a commercial agreement. The organizer makes the request. |
+| A local gym wants Hypha at one club. | Request an agreement for that location. It could be free and limited to that club. |
+| A chain wants to add facilities or expand an existing use. | Request a review before expanding. An agreement for several locations may carry a fee. |
 
-## Request commercial self-hosting permission
+Courts, staff, dues and other event expenses can still cost money. Sanctioned competitions may require memberships or approved software. Check the rules for your event.
 
-Use the [commercial self-hosting feedback form](https://hypha.lol/feedback/?topic=licensing). Include your organization, what you'd use Hypha for, the event dates or number of locations, and a reply email. You do not need to share account credentials, invitation links, player data or payment information.
+## Request a commercial agreement
 
-There is no published price and no charge for asking. A written agreement can be free or quote a flat fee for a given event, location, term, or integration. It specifies who may run the copy, what they may do with it, how long permission lasts, what is included, and whether renewal or resale is permitted. Operating your server, storing data, backups, updates and ongoing support are your responsibility unless otherwise agreed.
+[Send a private request to Hypha](https://hypha.lol/feedback/?topic=licensing). Include the following details.
 
-Planned distribution is **source-available**, not OSI open source. Third-party materials stay under their own terms. Permission to run the software does not automatically grant permission to use the Hypha name or logo in a way that implies endorsement.
+- Your organization, intended use and a reply email
+- The number and location of facilities, proposed dates and duration
+- Any fees, membership arrangements or plans for profit
+- What’s changing if you’re expanding an existing agreement
+
+Leave out player information, private links, credentials and payment details. A request is free. It grants no permission and creates no obligation to pay.
+
+An agreement may be free or paid. It can cover a particular activity, organization, location and period. Please ask for a review before adding locations or expanding the agreed use.
+
+## Plans for independent hosting
+
+We’re preparing a source-available edition. There’s no public server package yet. We plan to make personal and noncommercial self-hosting completely free under the terms included with that release. Commercial self-hosting, managed services and integrations will require a separate agreement.
+
+Using the hosted app does not grant rights to distribute the software, resell it, offer a white-label version or imply Hypha’s endorsement. These uses need their own review. Third-party materials remain subject to their own terms.
